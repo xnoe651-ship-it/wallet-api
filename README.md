@@ -4,7 +4,7 @@ See https://docs.tonconsole.com/tonkeeper/deep-linking for up-to-date info.
 
 <br/><br/><br/><br/>
 
-<hr/>
+<hr/>.
 
 # Tonkeeper Wallet API Draft
 
